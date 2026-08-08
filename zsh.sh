@@ -402,3 +402,12 @@ Dock Elemenary OS 8.0
 ===================================================================
 # mematikan auto start dock
 echo "X-GNOME-Autostart-enabled=false" | sudo tee -a /etc/xdg/autostart/io.elementary.desktop.wm.shell.desktop
+
+
+===================================================================
+Yarn
+===================================================================
+corepack enable
+corepack prepare yarn@stable --activate
+yarn -v
+
