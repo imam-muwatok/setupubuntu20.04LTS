@@ -411,3 +411,9 @@ corepack enable
 corepack prepare yarn@stable --activate
 yarn -v
 
+===================================================================
+PNPM
+===================================================================
+corepack enable
+corepack prepare pnpm@latest --activate
+
