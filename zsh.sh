@@ -417,3 +417,9 @@ PNPM
 corepack enable
 corepack prepare pnpm@latest --activate
 
+===================================================================
+Show minimize button EOS 8.0
+===================================================================
+gsettings set org.pantheon.desktop.gala.appearance button-layout :minimize,maximize,close
+
+
