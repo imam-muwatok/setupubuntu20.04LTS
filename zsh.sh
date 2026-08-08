@@ -55,10 +55,10 @@ ZCH / OH MY ZCH
 
 - install 
 
-sudo apt install zsh
+sudo apt install zsh -y
 
 
-sudo apt install git wget
+sudo apt install git wget -y
 sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
 
 cp ~/.oh-my-zsh/templates/zshrc.zsh-template ~/.zshrc
@@ -304,7 +304,7 @@ wingpanel-indicator-sysmon ✅
 ===================================================================
 # source
 https://github.com/casasfernando/wingpanel-indicator-sysmon
-sudo apt install gettext libgtop2-dev libgranite-dev libgtk-3-dev libwingpanel-dev libhandy-1-dev meson valac
+sudo apt install gettext libgtop2-dev libgranite-dev libgtk-3-dev libwingpanel-dev libhandy-1-dev meson valac -y
 
 git clone https://github.com/casasfernando/wingpanel-indicator-sysmon.git
 cd wingpanel-indicator-sysmon
@@ -388,3 +388,8 @@ find . -name "*.flac" -exec sh -c '
         echo "{}: ${bitdepth:-N/A}" >> list-unknown.txt
     fi
 ' \;
+===================================================================
+Dock Elemenary OS 8.0
+===================================================================
+# mematikan auto start dock
+echo "X-GNOME-Autostart-enabled=false" | sudo tee -a /etc/xdg/autostart/io.elementary.desktop.wm.shell.desktop
