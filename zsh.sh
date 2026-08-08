@@ -241,6 +241,15 @@ nvm install v22.16.0
 # chage version
 nvm use 14.17.1
 ===================================================================
+curl -o- https://githubusercontent.com | bash
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+source ~/.zshrc
+nvm install --lts
+
+
+
+===================================================================
 Pantheon-Tweaks EOS 8
 ===================================================================
 
