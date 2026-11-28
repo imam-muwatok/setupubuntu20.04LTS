@@ -422,4 +422,22 @@ Show minimize button EOS 8.0
 ===================================================================
 gsettings set org.pantheon.desktop.gala.appearance button-layout :minimize,maximize,close
 
+===================================================================
+Install gh auth dengan apt
+===================================================================
+# Instalasi GitHub CLI via APT :
+sudo apt update && sudo apt install -y curl
+sudo mkdir -p -m 755 /etc/apt/keyrings
+curl -fsSL https://github.com | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null
+sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg
+
+# Instal paket gh:
+sudo apt update
+sudo apt install -y gh
+
+# Autentikasi Akun dengan gh auth
+gh auth login
+
+2E29-D38C
+
 
